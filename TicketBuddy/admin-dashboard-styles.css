@@ -1,0 +1,94 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #9aa098;
+  }
+  
+  li {
+    float: left;
+  }
+  
+  li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 20px 80px;
+    text-decoration: none;
+  }
+  
+  /* Change the link color to #111 (black) on hover */
+  li a:hover {
+    background-color: grey;
+  }
+
+  .dashboard {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+
+.tile {
+    background-color: #ebf0eb;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+.total-events, .new-requests, .tickets-sold, .upcoming-events, .pending-events {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.tile-description {
+    color: #666;
+    font-size: 14px;
+}
+
+.upcoming-recent-events {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.event-tile {
+    width: 300px; /* Set a fixed width for each tile */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    padding: 20px;
+    box-sizing: border-box; /* Ensure padding and border are included in the width */
+}
+
+.event-image {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.event-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.section-tag{
+  background-color: #007bff;
+        color: #ffffff;
+        padding: 10px;
+        font-size: 24px;
+        font-weight: bold;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+}

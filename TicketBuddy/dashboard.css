@@ -1,0 +1,531 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* horizontal bar */
+.top-bar {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(42, 73, 75);
+    color: #f8f9fa;
+}
+.main-content {
+    flex-grow: 1;
+}
+.upper-bar {
+    width: 100%;
+    background-color: rgb(107, 125, 141);
+    padding: 15px 0 10px 0;
+}
+.profile {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+.profile i {
+    margin-right: 40px;
+    color: #fff;
+}
+/* Side bar navigation menu */
+nav {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background-color: rgb(0, 37, 58);
+    display: flex;
+    padding-top: 13%;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+nav li {
+    list-style: none;
+   
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(252, 254, 255);
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+nav a i {
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    padding-left: 30px;
+}
+
+nav a:hover i {
+    margin-right: 20px;
+}
+
+
+/* The home section */
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 5%;
+    transition: all 0.5s ease-in-out;
+
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  
+  textarea {
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    max-width: 300px;
+    min-height: 50px;
+    font-size: 16px;
+    line-height: 1.5;
+    resize: none;
+    transition: all 0.5s ease-in-out;
+}
+
+textarea:hover {
+    border-color: #546c85; 
+    box-shadow: 0 0 10px #546c85; 
+}
+  
+  
+/* The styles are for the add events section */
+
+
+#add-events {
+    width: 50%;
+    display: none;
+    align-items: center;
+    margin-top: 25px;
+    position: relative;
+    left: 30%;
+    margin-bottom: 5%;
+    border-radius: 15px; 
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); 
+    background-color: #ccd4db; 
+}
+
+#multiStepForm {
+    position: relative;
+    left: 23%;
+    width: 60%;
+    
+}
+
+#imagePreview {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 2px solid;
+    display: none;
+}
+
+.form-step {
+    margin-bottom: 20px;
+}
+
+.form-step h4 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.form-step label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.form-step input[type="text"],
+.form-step input[type="date"],
+.form-step input[type="time"],
+.form-step textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-step input[type="file"] {
+    margin-top: 5px;
+}
+
+.form-step fieldset {
+    border: none;
+    margin-top: 7%;
+    padding-top: 5%;
+    
+}
+
+.form-step fieldset legend {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.form-step fieldset label {
+    display: block;
+    margin-top: 5px;
+}
+
+.event-btn {
+    display: inline-block;
+    font-size: 1em;
+    padding: 10px 20px;
+    margin: 10px 2px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: #325b81;
+    border: none;
+    border-radius: 15px;
+    transition: all 0.5s;
+}
+
+.event-btn:hover {
+    background-color: #353385
+}
+
+.event-btn:active {
+    background-color: #3e578e;
+    box-shadow: 0 5px #666;
+    transform: translateY(4px);
+}
+
+.event-btn:hover {
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+}
+
+.event-btn span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+
+/* event drafts section  */
+#draft-events {
+    display: flex;
+    display: none;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    background-color: #f8f9fa;
+    width: 100%;
+    margin: 0 auto;
+}
+
+#draft-events button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#draft-events button:hover {
+    background-color: #0056b3;
+}
+
+#eventContainer {
+    display: flex;
+    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#published-events {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 5%;
+}
+
+
+ #ticket-orders {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 5%;
+ }
+
+
+
+ /* Draft Section from here on out */
+
+ .btnsection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.btnsection h3 {
+    margin-bottom: 20px;
+}
+
+.btnsection button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.btnsection button:hover {
+    background-color: #0056b3;
+}
+#eventEditForm {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    background-color: #f8f9fa;
+    width: 70%;
+    margin-top: 20px;
+    margin-left: 19%;
+}
+
+#eventEditForm legend {
+    font-size: 24px;
+    color: #007bff;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+#eventEditForm label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 18px;
+    width: 30%;
+}
+
+#eventEditForm input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+#eventEditForm i.fas {
+    margin-right: 5px;
+    color: #007bff;
+}
+
+ .secondform {
+    display: flex;
+    flex-wrap: wrap;
+    width: 70%;
+    margin-left: 19%;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.secondform .upperform {
+    display: flex;
+    flex-direction: column;
+}
+
+.secondform label, .secondform input, .secondform textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+}
+
+.secondform label {
+    margin-bottom: 5px;
+}
+
+.timer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa;
+    width: 70%;
+    margin-left: 19%;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.timer h4 {
+    width: 100%;
+    color: #6c757d;
+    margin-bottom: 10px;
+}
+
+.timer label {
+    display: inline-block;
+    width: 100px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+.timer label, .timer input {
+    flex: 1 0 180px;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+}
+
+
+
+.timer button {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+    padding: 10px 24px;
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+}
+
+.timer button:hover {
+    background-color: #0069d9;
+    border-color: #0062cc;
+}
+
+
+#ticketPopup {
+    display: flex;
+    display: none;
+    position: absolute;
+    top: 30%;
+    left: 28%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    background-color: #f8f9fa;
+    width: 50%;
+    margin: 0 auto;
+}
+
+#ticketPopup .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #ec0000;
+}
+
+#ticketPopup h4 {
+    font-size: 24px;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+#ticketPopup label, #ticketPopup input, #ticketPopup textarea, #ticketPopup select {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+}
+
+#ticketPopup button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+#ticketPopup button:hover {
+    background-color: #0056b3;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background-color: white;
+    z-index: 1000;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.event-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #7CB9E8;
+}
+
+
+ 

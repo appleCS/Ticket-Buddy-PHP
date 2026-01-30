@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicketBuddy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.4.1/css/all.css" integrity="sha384-5sAR7xN1Nv6T6+dT2mhtzEpVJvfS3NScPQTrOxhwjIuvcA67KV2R5Jz6kr4abQsz" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300&family=Montserrat:wght@200&family=Work+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="hero">
+    <div class="navbar">
+        <div class="navbar-brand">
+          <img src="images/ticketbuddy-logo.jpg" alt="">
+        </div>
+       
+      <div class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="How.html">How It Works</a>
+        <a href="features.html">Features</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="aboutus.html">About</a>
+      </div>
+
+     <div class="navbar-button">
+        <!-- <button>Create Event</button> -->
+        <button><a href="organizer-get-started.php">Be a Creator</a></button>
+        <button id="loginButton">Login</button>
+     </div>
+
+    </div>
+
+    <div class="login-section">    
+    
+      <div class="container">
+          <div class="login-form">
+              <h2><i class="fas fa-user"></i> Welcome, please login</h2>
+              <form action="login-backend.php" method="post">
+                  <label for="username"><i class="fas fa-user"></i> Username:</label><br>
+                  <input type="text" id="username" name="username" required><br>
+                  <label for="password"><i class="fas fa-lock"></i> Password:</label><br>
+                  <input type="password" id="password" name="password" required><br>
+                  <input type="submit" value="Submit">
+              </form>
+              <div class="signup">
+                <label for="signup">You don't have a ticket buddy yet?</label><br>
+                <a href="signup.php">Sign Up</a>
+              </div>
+              <div class="icon-container">
+                  <a href="#"><i class="fas fa-headset"></i> Customer Support</a>
+                  <a href="#"><i class="fas fa-question-circle"></i> Help</a>
+                  <a href="#"><i class="fab fa-facebook"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+              </div>
+          </div>
+         
+          <div class = "vertical"></div>
+          <div class="login-circle"><i class="fas fa-plus"></i></div>
+          <div class="image-container">
+
+              <div class="small-circle"><span id="closeButton"  class = "close-button">X</span></div>
+              <img src="images/Nombre-de-participants-team-building.jpeg" alt="Image">
+             
+          </div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+        <h1 class="hero-heading"> Welcome To TicketBuddy</h1>
+        <P>Where Attending comes with ease, Your next adventure is just a click away!</P>
+        <button class="cta">Create</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/Event1-removebg-preview.png" alt="">
+    </div>
+</section>
+
+<div class="search-container">
+    <input type="text" class="search-input" placeholder="Search...">
+    <button type="submit" class="search-button">Search</button>
+  </div>
+
+
+    <section class="features">
+      <div class="categories">
+      <h1>Event categories</h1>
+      <i class="fas fa-solid fa-layer-group fa-2x"></i>
+    </div>
+        <div class="setup">
+            <div class="grid">
+                <i class="fas fa-briefcase fa-2x"></i>
+                <p><a href="view-events-by-category.php?category=1">Business</a></p>
+            </div>
+            <div class="grid">
+              <i class="fas fa-hand-holding-heart fa-2x"></i>
+                <p><a href="view-events-by-category.php?category=2">charity</a></p>
+            </div>
+
+            <div class="grid">
+              <i class="fas fa-users fa-2x"></i>
+                <p><a href="view-events-by-category.php?category=9">Community &
+                  Culture</a></p>
+            </div>
+
+            <div class="grid">
+              <i class="fas fa-graduation-cap fa-2x"></i>
+                <p>Education</p>
+            </div>
+
+            <div class="grid">
+              <i class="fas fa-home fa-2x"></i>
+                <p>promotion</p>
+            </div>
+
+            <div class="grid">
+              <i class="fas fa-tshirt fa-2x"></i>
+                <p>Fashion</p>
+            </div>
+            <div class="grid">
+              <i class="fas fa-film fa-2x"></i> 
+              <p>Entertainment</p>
+          </div>
+          <div class="grid">
+            <i class="fas fa-paint-brush fa-2x"></i>
+            <p>Performing & Visual Arts</p>
+        </div>
+        <div class="grid">
+          <i class="fas fa-utensils fa-2x"></i>
+          <p>Food &
+            Drink</p>
+        </div>
+                 <div class="grid">
+                      <i class="fas fa-couch fa-2x"></i>
+                         <p>Home &
+                          Lifestyle</p>
+                     </div>
+                     <div class="grid">
+                      <i class="fas fa-heartbeat fa-2x"></i>
+                         <p>Health
+                          & Wellbeing</p>
+                     </div>
+                     <div class="grid">
+                      <i class="fas fa-flask fa-2x"></i>
+                         <p>Science &
+                          Technology</p>
+                     </div>
+        </div>
+    </section>
+
+    <section class="carousel">
+
+    <div class="slideshow-container">
+
+     
+      <div class="mySlides fade">
+        
+        <img src="images/Event1-removebg-preview.png" style="width:100%">
+        <div class="text">Easy Access</div>
+      </div>
+    
+      <div class="mySlides fade">
+        
+        <img src="images/Et3-removebg-preview.png" style="width:100%">
+        <div class="text">Full control Available</div>
+      </div>
+    
+      <div class="mySlides fade">
+        
+        <img src="images/Et2.png" style="width:100%">
+        <div class="text">Full creative Management</div>
+      </div>
+    
+      
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    <br>
+    
+    <!-- The dots and the circles -->
+    <div style="text-align:center">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+
+  </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>How It Works</h3>
+          <p>Learn how to create and promote your own events with our easy-to-use platform.</p>
+          <a href="#" class="footer-btn">Get Started</a>
+        </div>
+        <div class="footer-section">
+          <h3>Features</h3>
+          <ul>
+            <li>Customizable event pages</li>
+            <li>Online ticketing and payment</li>
+            <li>Real-time analytics and insights</li>
+            <li>Marketing and social media tools</li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Support</h3>
+          <p>Need help or have a question? Contact our friendly and knowledgeable support team.</p>
+          <a href="#" class="footer-btn">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2023 Make it like u mean it. All rights reserved.</p>
+      </div>
+    </footer>
+     
+
+
+      <script src="Exp.js"></script>
+    
+</body>
+</html>
